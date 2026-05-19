@@ -1,20 +1,9 @@
-import React from 'react';
-
-const DetalleTarea = () => {
-  return (
-    <div className="p-6">
-      <h2 className="text-2xl font-bold text-slate-800 mb-2">Detalle de la Tarea</h2>
-      <p className="text-slate-600">Consumir los datos externos con useEffect.</p>
-    </div>
-  );
-};
-
-export default DetalleTarea;import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import Button from '../atoms/Button';
 
 const DetalleTarea = () => {
-  const { id } = useParams(); 
+  const { id } = useParams();
   const navigate = useNavigate();
 
   const [todoApi, setTodoApi] = useState(null);
@@ -90,7 +79,7 @@ const DetalleTarea = () => {
           </div>
         )}
 
-        {/* Tercer Estado: Datos Correctos*/}
+        {/* Tercer Estado: Datos Correctos */}
         {!loading && !error && todoApi && (
           <div className="space-y-4">
             <div className="grid grid-cols-2 gap-4 bg-slate-50 p-4 rounded-xl border border-slate-100 text-sm">

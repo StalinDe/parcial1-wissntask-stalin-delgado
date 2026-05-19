@@ -1,4 +1,3 @@
-import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTareasStore } from '../store/useTareasStore';
 import { useForm } from '../hooks/useForm';
@@ -37,7 +36,7 @@ const FormularioTarea = () => {
       <p className="text-sm text-slate-500 mb-6">Completa los campos para asignar la actividad al backlog.</p>
 
       <form onSubmit={handleSubmit(alEnviarConExito)} className="space-y-4">
-        {/* Campo para elNombre */}
+        {/* Campo para el Nombre */}
         <div className="flex flex-col gap-1.5">
           <label htmlFor="nombre" className="text-sm font-medium text-slate-700">
             Nombre de la tarea <span className="text-rose-500">*</span>
@@ -55,7 +54,7 @@ const FormularioTarea = () => {
                 : 'border-slate-200 focus:ring-indigo-500'
             }`}
           />
-          {/* Mensaje de error en texto rojo*/}
+          {/* Mensaje de error en texto rojo */}
           {errors.nombre && (
             <p className="text-xs text-rose-600 font-medium">{errors.nombre}</p>
           )}
